@@ -1,0 +1,237 @@
+[
+    {
+        "pref": "北海道",
+        "product": "ジンギスカン",
+        "famous_person": "大泉洋"
+    },
+    {
+        "pref": "青森県",
+        "product": "いちご煮",
+        "famous_person": "太宰治"
+    },
+    {
+        "pref": "岩手県",
+        "product": "わんこそば",
+        "famous_person": "宮崎賢治"
+    },
+    {
+        "pref": "宮城県",
+        "product": "こけし",
+        "famous_person": "サンドウィッチマン"
+    },
+    {
+        "pref": "秋田県",
+        "product": "いぶりがっこ",
+        "famous_person": "小野小町"
+    },
+    {
+        "pref": "山形県",
+        "product": "さくらんぼ",
+        "famous_person": "伊達政宗"
+    },
+    {
+        "pref": "福島県",
+        "product": "わっぱ飯",
+        "famous_person": "梅沢冨美男"
+    },
+    {
+        "pref": "茨城県",
+        "product": "そぼろ納豆",
+        "famous_person": "渡辺直美"
+    },
+    {
+        "pref": "栃木県",
+        "product": "益子焼",
+        "famous_person": "U字工事"
+    },
+    {
+        "pref": "群馬県",
+        "product": "おっきりこみ",
+        "famous_person": "布袋寅泰"
+    },
+    {
+        "pref": "埼玉県",
+        "product": "狭山茶",
+        "famous_person": "羽生善治"
+    },
+    {
+        "pref": "千葉県",
+        "product": "羊羹",
+        "famous_person": "マツコ・デラックス"
+    },
+    {
+        "pref": "東京都",
+        "product": "雷おこし",
+        "famous_person": "木村拓哉"
+    },
+    {
+        "pref": "神奈川県",
+        "product": "へらへら団子",
+        "famous_person": "美空ひばり"
+    },
+    {
+        "pref": "新潟県",
+        "product": "日本酒",
+        "famous_person": "田中角栄"
+    },
+    {
+        "pref": "富山県",
+        "product": "高岡銅器",
+        "famous_person": "藤子・F・不二雄"
+    },
+    {
+        "pref": "石川県",
+        "product": "長生殿",
+        "famous_person": "前田利家"
+    },
+    {
+        "pref": "福井県",
+        "product": "六条大麦",
+        "famous_person": "五木ひろし"
+    },
+    {
+        "pref": "山梨県",
+        "product": "ほうとう",
+        "famous_person": "武田信玄"
+    },
+    {
+        "pref": "長野県",
+        "product": "野沢菜",
+        "famous_person": "新海誠"
+    },
+    {
+        "pref": "岐阜県",
+        "product": "富有柿",
+        "famous_person": "島崎藤村"
+    },
+    {
+        "pref": "静岡県",
+        "product": "わさび漬け",
+        "famous_person": "広瀬すず"
+    },
+    {
+        "pref": "愛知県",
+        "product": "外郎",
+        "famous_person": "イチロー"
+    },
+    {
+        "pref": "三重県",
+        "product": "赤福餅",
+        "famous_person": "松尾芭蕉"
+    },
+    {
+        "pref": "滋賀県",
+        "product": "小泉紅かぶら",
+        "famous_person": "西川貴教"
+    },
+    {
+        "pref": "京都府",
+        "product": "千枚漬け",
+        "famous_person": "佐々木蔵之介"
+    },
+    {
+        "pref": "大阪府",
+        "product": "てっちり",
+        "famous_person": "岡田准一"
+    },
+    {
+        "pref": "兵庫県",
+        "product": "いかなごのくぎ煮",
+        "famous_person": "北川景子"
+    },
+    {
+        "pref": "奈良県",
+        "product": "吉野葛わらび餅",
+        "famous_person": "明石家さんま"
+    },
+    {
+        "pref": "和歌山県",
+        "product": "伊予柑",
+        "famous_person": "徳川吉宗"
+    },
+    {
+        "pref": "鳥取県",
+        "product": "らっきょう",
+        "famous_person": "イモトアヤコ"
+    },
+    {
+        "pref": "島根県",
+        "product": "冬虫夏草",
+        "famous_person": "森鴎外"
+    },
+    {
+        "pref": "岡山県",
+        "product": "吉備団子",
+        "famous_person": "千鳥"
+    },
+    {
+        "pref": "広島県",
+        "product": "牡蠣",
+        "famous_person": "有吉弘行"
+    },
+    {
+        "pref": "山口県",
+        "product": "萩焼",
+        "famous_person": "長州力"
+    },
+    {
+        "pref": "徳島県",
+        "product": "ぼうぜの姿寿司",
+        "famous_person": "米津玄師"
+    },
+    {
+        "pref": "香川県",
+        "product": "うどん",
+        "famous_person": "平賀源内"
+    },
+    {
+        "pref": "愛媛県",
+        "product": "じゃこ天",
+        "famous_person": "正岡子規"
+    },
+    {
+        "pref": "高知県",
+        "product": "ゆず",
+        "famous_person": "坂本龍馬"
+    },
+    {
+        "pref": "福岡県",
+        "product": "おきゅうと",
+        "famous_person": "橋本環奈"
+    },
+    {
+        "pref": "佐賀県",
+        "product": "須古寿司",
+        "famous_person": "大隈重信"
+    },
+    {
+        "pref": "長崎県",
+        "product": "カステラ",
+        "famous_person": "カズオ・イシグロ"
+    },
+    {
+        "pref": "熊本県",
+        "product": "馬肉",
+        "famous_person": "尾田栄一郎"
+    },
+    {
+        "pref": "大分県",
+        "product": "かぼす",
+        "famous_person": "福沢諭吉"
+    },
+    {
+        "pref": "宮崎県",
+        "product": "飫肥の天ぷら",
+        "famous_person": "とろサーモン（芸人）"
+    },
+    {
+        "pref": "鹿児島県",
+        "product": "知覧茶",
+        "famous_person": "長渕剛"
+    },
+    {
+        "pref": "沖縄県",
+        "product": "ミミガー",
+        "famous_person": "安室奈美恵"
+    }
+]
